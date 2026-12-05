@@ -1,4 +1,4 @@
-# PM-Synthesis_Ballistics
+# Physical Modeling Synthesis: Ballistics Model
 
 ## Project Overview
 
