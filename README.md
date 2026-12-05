@@ -8,6 +8,6 @@ A procedural sound synthesis tool developed in Max/MSP and JavaScript that explo
 
 | Name | LinkedIn |
 | --- | --- |
-| Adam Vogel | [LinkedIn](https://www.linkedin.com/in/adam-vogel224/) |
-| Micah Lim | [LinkedIn](https://www.linkedin.com/in/micahjihoonlim/) |
-| Caleb Spain | [LinkedIn](https://www.linkedin.com/in/caleb-spain-b259ab331/) |
+| Adam Vogel | [adam-vogel](https://www.linkedin.com/in/adam-vogel224/) |
+| Micah Lim | [micahjihoonlim](https://www.linkedin.com/in/micahjihoonlim/) |
+| Caleb Spain | [caleb-spain](https://www.linkedin.com/in/caleb-spain-b259ab331/) |
